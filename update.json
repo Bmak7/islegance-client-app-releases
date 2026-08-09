@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "applicationId": "com.issambarber.client",
   "minimumVersionCode": 2,
-  "latestVersionCode": 4,
-  "latestVersionName": "1.3.0",
-  "apkUrl": "https://github.com/Bmak7/islegance-client-app-releases/releases/download/v1.3.0/ISLEGANCE-Client-1.3.0.apk",
-  "sha256": "13f09e7edc0c7fd6e8eaa43b6cac252464a08c6d314df156fb3e0fe370f94e",
-  "publishedAt": "2026-08-09T00:00:00.000Z",
+  "latestVersionCode": 5,
+  "latestVersionName": "1.4.0",
+  "apkUrl": "https://github.com/Bmak7/islegance-client-app-releases/releases/latest/download/ISLEGANCE-Client.apk",
+  "sha256": "9081f0cffb4c4946a8f88d9e3a59f5da7a0edd219bb387e9f520fab06e92e5dd",
+  "publishedAt": "2026-08-09T18:14:24.000Z",
   "releaseNotes": [
-    "إضافة التحقق الآمن من تحديثات تطبيق أندرويد.",
-    "تحسين سلاسة الحجز واختيار الحلاق.",
-    "دعم أحدث قواعد الأسعار والإيصالات."
+    "تحسين حجز المجموعات: اختيار عدد الأشخاص أولاً من 1 إلى 20.",
+    "اختيار الخدمات أو الباقة بشكل مستقل لكل شخص مع متابعة واضحة للتقدم.",
+    "إمكانية مراجعة اختيارات كل شخص وتعديلها قبل إرسال الحجز."
   ]
 }
