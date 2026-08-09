@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "applicationId": "com.issambarber.client",
   "minimumVersionCode": 2,
-  "latestVersionCode": 5,
-  "latestVersionName": "1.4.0",
-  "apkUrl": "https://github.com/Bmak7/islegance-client-app-releases/releases/latest/download/ISLEGANCE-Client.apk",
-  "sha256": "9081f0cffb4c4946a8f88d9e3a59f5da7a0edd219bb387e9f520fab06e92e5dd",
-  "publishedAt": "2026-08-09T18:14:24.000Z",
+  "latestVersionCode": 6,
+  "latestVersionName": "1.5.0",
+  "apkUrl": "https://github.com/Bmak7/islegance-client-app-releases/releases/download/v1.5.0/ISLEGANCE-Client.apk",
+  "sha256": "1c6cf3f430283a1ca4840ffb503520804fd21ac73278917c56e3bd33e483ce4d",
+  "publishedAt": "2026-08-09T18:46:13.000Z",
   "releaseNotes": [
-    "تحسين حجز المجموعات: اختيار عدد الأشخاص أولاً من 1 إلى 20.",
-    "اختيار الخدمات أو الباقة بشكل مستقل لكل شخص مع متابعة واضحة للتقدم.",
-    "إمكانية مراجعة اختيارات كل شخص وتعديلها قبل إرسال الحجز."
+    "تبسيط إنشاء الحساب بإزالة حقل رمز ربط الحساب.",
+    "اعتماد كلمة مرور من 6 أحرف على الأقل مع زر لإظهارها أو إخفائها.",
+    "تحسين التوافق مع روابط تحديث التطبيق الحالية والمستقبلية."
   ]
 }
