@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "applicationId": "com.issambarber.client",
   "minimumVersionCode": 2,
-  "latestVersionCode": 6,
-  "latestVersionName": "1.5.0",
-  "apkUrl": "https://github.com/Bmak7/islegance-client-app-releases/releases/download/v1.5.0/ISLEGANCE-Client.apk",
-  "sha256": "1c6cf3f430283a1ca4840ffb503520804fd21ac73278917c56e3bd33e483ce4d",
-  "publishedAt": "2026-08-09T18:46:13.000Z",
+  "latestVersionCode": 7,
+  "latestVersionName": "1.6.0",
+  "apkUrl": "https://github.com/Bmak7/islegance-client-app-releases/releases/download/v1.6.0/ISLEGANCE-Client.apk",
+  "sha256": "4abf7998c3737ab86b227a76e0949b27f8bc631fb79c900ee6277e19b9e5d1a5",
+  "publishedAt": "2026-08-10T16:34:49.000Z",
   "releaseNotes": [
-    "تبسيط إنشاء الحساب بإزالة حقل رمز ربط الحساب.",
-    "اعتماد كلمة مرور من 6 أحرف على الأقل مع زر لإظهارها أو إخفائها.",
-    "تحسين التوافق مع روابط تحديث التطبيق الحالية والمستقبلية."
+    "تصميم جديد لشاشة نجاح الحجز مع علامة صح متحركة وواضحة.",
+    "تحسين حركة النجاح مع دعم إعداد تقليل الحركة في الهاتف.",
+    "تبسيط شاشة النجاح والإبقاء على زر مواعيدي فقط."
   ]
 }
