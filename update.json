@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "applicationId": "com.issambarber.client",
   "minimumVersionCode": 2,
-  "latestVersionCode": 10,
-  "latestVersionName": "1.9.0",
-  "apkUrl": "https://github.com/Bmak7/islegance-client-app-releases/releases/download/v1.9.0/ISLEGANCE-Client.apk",
-  "sha256": "c081b3ca3ee9de5a819f8f8dd6aa6618206d6702a5384dda1a2760b21d7d6504",
-  "publishedAt": "2026-08-11T16:42:55.000Z",
+  "latestVersionCode": 12,
+  "latestVersionName": "1.9.2",
+  "apkUrl": "https://github.com/Bmak7/islegance-client-app-releases/releases/download/v1.9.2/ISLEGANCE-Client.apk",
+  "sha256": "370eccaa103cffb3d820e688e3b818be3aff610c0b57495e7c61061540127314",
+  "publishedAt": "2026-08-24T09:55:06.000Z",
   "releaseNotes": [
-    "إضافة اختيار تلقائي للحلاق المتاح الآن أو الأقل انتظاراً.",
-    "عرض حالة الطابور المباشرة لكل حلاق أثناء الحجز الفوري والمستعجل.",
-    "تحديث الاختيار الذكي تلقائياً أثناء البقاء في خطوة اختيار الحلاق."
+    "إنشاء الحساب صار بالاسم ورقم الهاتف فقط، بدون كلمة مرور.",
+    "رقم هاتفك هو حسابك: 0655293760 و +213655293760 نفس الرقم.",
+    "ربط تلقائي بسجلّك في المحل عند التسجيل بنفس رقم هاتفك."
   ]
 }
